@@ -147,18 +147,18 @@ I am an independent software and mobile game developer.
   <tr>
     <th>Languages</th>
     <td style="vertical-align: bottom">
-      <img src="imgs/cpp_logo.svg" alt="C++ programming language" title="C++ programming language" height="50" width="auto" />
-      <img src="imgs/csharp.svg" alt="C# programming language" title="C# programming language" height="50" width="auto" />
-      <img src="imgs/kotlin.svg" alt="Kotlin programming language" title="Kotlin programming language" height="50" width="auto" />
-      <img src="imgs/typescript.png" alt="TypeScript programming language" title="TypeScript programming language" height="50" width="auto" />
+      <img src="imgs/cpp_logo.svg" alt="C++ programming language" title="C++ programming language" height="50" width="45" />
+      <img src="imgs/csharp.svg" alt="C# programming language" title="C# programming language" height="50" width="45" />
+      <img src="imgs/kotlin.svg" alt="Kotlin programming language" title="Kotlin programming language" height="50" width="50" />
+      <img src="imgs/typescript.png" alt="TypeScript programming language" title="TypeScript programming language" height="50" width="50" />
     </td>
   </tr>
   <tr>
     <th>Frameworks</th>
     <td style="vertical-align: bottom">
-      <img src="imgs/aspnet.svg" alt="ASP.NET framework" title="ASP.NET framework" height="50" width="auto" />
-      <img src="imgs/angular.png" alt="Angular framework" title="Angular framework" height="50" width="auto" />
-      <img src="imgs/react.svg" alt="React framework" title="React framework" height="50" width="auto" />
+      <img src="imgs/aspnet.svg" alt="ASP.NET framework" title="ASP.NET framework" height="50" width="50" />
+      <img src="imgs/angular.png" alt="Angular framework" title="Angular framework" height="50" width="50" />
+      <img src="imgs/react.svg" alt="React framework" title="React framework" height="50" width="56" />
     </td>
   </tr>
 </table>
