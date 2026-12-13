@@ -30,7 +30,7 @@ I am an independent software and mobile game developer.
         /><a target="_blank" href="https://libgdx.com/"
           ><img
             style="width: auto; height: 50px; display: inline; padding: 5px"
-            src="imgs/libgdx.png"
+            src="imgs/libgdx.svg"
             alt="LibGDX"
             title="LibGDX"
         /></a>
@@ -104,7 +104,7 @@ I am an independent software and mobile game developer.
         /><a target="_blank" href="https://libgdx.com/"
           ><img
             style="width: auto; height: 50px; display: inline; padding: 5px"
-            src="imgs/libgdx.png"
+            src="imgs/libgdx.svg"
             alt="LibGDX"
             title="LibGDX"
         /></a>
@@ -147,69 +147,18 @@ I am an independent software and mobile game developer.
   <tr>
     <th>Languages</th>
     <td style="vertical-align: bottom">
-      <img
-        src="imgs/cpp_logo.png"
-        alt="C++ programming language"
-        title="C++ programming language"
-        height="50"
-        width="auto"
-      />
-      <img
-        src="imgs/java_logo.png"
-        alt="Java programming language"
-        title="Java programming language"
-        height="50"
-        width="auto"
-      />
-      <img
-        src="imgs/typescript.png"
-        alt="TypeScript programming language"
-        title="TypeScript programming language"
-        height="50"
-        width="auto"
-      />
-    </td>
-    <td style="vertical-align: bottom">
-      <img
-        src="imgs/csharp.png"
-        alt="C# programming language"
-        title="C# programming language"
-        height="35"
-        width="auto"
-      />
-      <img
-        src="imgs/javascript.png"
-        alt="JavaScript programming language"
-        title="JavaScript programming language"
-        height="35"
-        width="auto"
-      />
-      <img
-        src="imgs/php.png"
-        alt="PHP programming language"
-        title="PHP programming language"
-        height="35"
-        width="auto"
-      />
-      <img
-        src="imgs/python.svg"
-        alt="Python programming language"
-        title="Python programming language"
-        height="35"
-        width="auto"
-      />
+      <img src="imgs/cpp_logo.svg" alt="C++ programming language" title="C++ programming language" height="50" width="auto" />
+      <img src="imgs/csharp.svg" alt="C# programming language" title="C# programming language" height="50" width="auto" />
+      <img src="imgs/kotlin.svg" alt="Kotlin programming language" title="Kotlin programming language" height="50" width="auto" />
+      <img src="imgs/typescript.png" alt="TypeScript programming language" title="TypeScript programming language" height="50" width="auto" />
     </td>
   </tr>
   <tr>
     <th>Frameworks</th>
     <td style="vertical-align: bottom">
-      <img src="imgs/angular.png" alt="Angular framework" title="Angular framework" height="50" width="50" />
-      <img src="imgs/express.png" alt="Node.js runtime" title="Node.js runtime" height="50" width="50" />
-    </td>
-    <td style="vertical-align: bottom">
-      <img src="imgs/react.svg" alt="React framework" title="React framework" height="35" width="auto" />
-      <img src="imgs/laravel.png" alt="Laravel framework" title="Laravel framework" height="35" width="auto" />
-      <img src="imgs/spring.png" alt="Spring framework" title="Spring framework" height="35" width="auto" />
+      <img src="imgs/aspnet.svg" alt="ASP.NET framework" title="ASP.NET framework" height="50" width="auto" />
+      <img src="imgs/angular.png" alt="Angular framework" title="Angular framework" height="50" width="auto" />
+      <img src="imgs/react.svg" alt="React framework" title="React framework" height="50" width="auto" />
     </td>
   </tr>
 </table>
